@@ -154,7 +154,7 @@ h1, span{
 }
 
 .ghost{
-  opacity: 0;
+  visibility: hidden;
 }
 
 .cta{
