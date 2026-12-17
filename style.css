@@ -1,0 +1,181 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.site-header{
+  background-color: rgb(12, 12, 39);
+  min-height: 10vh;
+  padding: 20px 50px;
+  width: 100%;
+  vertical-align: middle;
+}
+
+.brand, .main-nav{
+  display: inline-block;
+  vertical-align: middle;
+}
+
+.main-nav li{
+  display: inline-block;
+  margin-left: 30px;
+}
+
+.brand{
+  width: 30%;
+  text-align: left;
+}
+
+.brand img{
+  display: inline-block;
+  width: 50%;
+}
+
+.main-nav{
+  width: 69%;
+  text-align: right;
+}
+
+.main-nav a{
+  text-decoration: none;
+  color: #b4b1b1;
+}
+
+.hero{ 
+  background: url(./images/hero.jpg) no-repeat center/cover scroll;
+  height: 100vh;
+  width: 100%;
+  text-align: center;
+  padding-top: 150px;
+  color: #fff;
+}
+
+.lead{
+  color: #dbd7d7;
+  margin-bottom: 50px;
+}
+
+.btn{
+  padding: 15px 30px;
+  border: none;
+  background-color: rgb(1, 73, 207);
+  color: #fff;
+  text-decoration: none;
+  border-radius: 10px;
+  font-size: 18px;
+  margin-inline: 5px;
+  border: rgb(1, 73, 207) solid 2px;
+}
+
+.btn-outline{
+  border: #fff solid 2px;
+  background-color: #ffffff00;
+}
+
+h1, span{
+  font-size: 55px;
+  margin-block: 30px;
+}
+
+.accent{
+  color: rgb(1, 73, 207);
+}
+
+.features{
+  text-align: center;
+  padding-block: 70px;
+  background-color: #f6f3f3;
+}
+
+.section-sub{
+  color: #2e2e2e;
+}
+
+.container h2{
+  font-size: 30px;
+  margin-block: 5px;
+}
+
+.card{
+  display: inline-block;
+  width: 20%;
+  padding: 25px;
+  margin: 10px;
+  background-color: #fff;
+  border-radius: 10px;
+  text-align: left;
+}
+
+.section-sub{
+  margin-bottom: 10px;
+}
+
+.card-1{
+  border-top: 5px solid rgb(1, 73, 207);
+}
+
+.card-2{
+  border-top: 5px solid rgb(122, 168, 255);
+}
+
+.card-3{
+  border-top: 5px solid rgb(229, 39, 67);
+}
+
+.num{
+  font-size: 15px;
+  color: rgb(1, 73, 207);
+}
+
+.container h3{
+  margin-block: 10px;
+}
+
+.skills{
+  text-align: center;
+  margin-block: 50px;
+}
+
+.skills li{
+  display: inline-block;
+  background-color: rgba(1, 73, 207, 0.219);
+  padding: 3px 10px;
+  border-radius: 10px;
+  font-size: 18px;
+  color: rgb(28, 8, 85);
+  border: 1px solid rgb(28, 8, 85);
+  margin: 10px 5px;
+}
+
+.skills ul{
+  margin-block: 10px;
+}
+
+.ghost{
+  opacity: 0;
+}
+
+.cta{
+  padding-block: 60px;
+  text-align: center;
+  background-color: rgb(1, 73, 207);
+  color: #fff;
+}
+
+.cta p{
+  margin: 10px 0px 40px 0;
+}
+
+.btn-light{
+  background-color: #fff;
+  color: rgb(28, 8, 85);
+}
+
+.site-footer{
+  padding-block: 20px;
+  text-align: center;
+  background-color: rgb(12, 12, 39);
+  color: #fff;
+}
